@@ -1,0 +1,6 @@
+Licensed by NVIDIA Corporation under the NVIDIA Open Model License
+Built on NVIDIA Cosmos
+
+This example uses GR00T-N1.7-3B with synthetic SO-101 demonstrations.
+No base model, imitation checkpoint or trained LoRA is distributed here.
+The training entry point in sft/train_titan_quality.py adapts NVIDIA Isaac-GR00T for mixed precision on Turing.

@@ -1,0 +1,1094 @@
+[
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73100,
+    "reward": 0.04040659645373296,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.1457974294132711
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73101,
+    "reward": 0.10065871367625819,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.07277801563939067
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73102,
+    "reward": 0.15540839378687923,
+    "success": false,
+    "peak_lift_m": 0.0013059941226209806,
+    "min_grasp_distance_m": 0.040420670979297565
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73103,
+    "reward": 0.26396762670781204,
+    "success": false,
+    "peak_lift_m": 0.03507113816483441,
+    "min_grasp_distance_m": 0.045692125441109
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73104,
+    "reward": 0.08839155433465501,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.08317475935868351
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73105,
+    "reward": 0.13038979748892915,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.052074600923694835
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73106,
+    "reward": 0.07458372493462821,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.09676308790952165
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73107,
+    "reward": 0.23101776990879996,
+    "success": false,
+    "peak_lift_m": 0.009397502336811712,
+    "min_grasp_distance_m": 0.01860441144616424
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73108,
+    "reward": 0.1398768258810606,
+    "success": false,
+    "peak_lift_m": 0.0016702943191360953,
+    "min_grasp_distance_m": 0.04987130601446
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73109,
+    "reward": 0.10281676608022898,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.07108099871791501
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73110,
+    "reward": 0.20311421431127658,
+    "success": false,
+    "peak_lift_m": 0.008674826394090361,
+    "min_grasp_distance_m": 0.02956816114474942
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73111,
+    "reward": 0.08226254949905297,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.08892359698875542
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73112,
+    "reward": 0.1059263795620064,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.06869732779867722
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73113,
+    "reward": 0.1876970423901618,
+    "success": false,
+    "peak_lift_m": 9.503929220751328e-05,
+    "min_grasp_distance_m": 0.023072440648688672
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73114,
+    "reward": 0.16821569862635857,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.031697107326797716
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73115,
+    "reward": 0.05805688684681909,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.11680300642317197
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73116,
+    "reward": 0.13704872650910496,
+    "success": false,
+    "peak_lift_m": 0.0007946960859064878,
+    "min_grasp_distance_m": 0.04973027213134996
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73117,
+    "reward": 0.07842502956500336,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.09274542294409223
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73118,
+    "reward": 0.04626170719597881,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.134971708589899
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73119,
+    "reward": 0.17362574999996488,
+    "success": false,
+    "peak_lift_m": 0.005582537954572746,
+    "min_grasp_distance_m": 0.03871555216135256
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73120,
+    "reward": 0.11425644374810262,
+    "success": false,
+    "peak_lift_m": 0.0016367065427235969,
+    "min_grasp_distance_m": 0.06675623858128117
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73121,
+    "reward": 0.11174602635279766,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.06441857946920068
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73122,
+    "reward": 0.0908884366568817,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.08094625074127025
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73123,
+    "reward": 0.2033311420285574,
+    "success": false,
+    "peak_lift_m": 0.021271913366862277,
+    "min_grasp_distance_m": 0.05300667867494746
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73124,
+    "reward": 0.06066691703189414,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.1132849914050178
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73125,
+    "reward": 0.07798626902255745,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.09319425158732263
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73126,
+    "reward": 0.10337390971673138,
+    "success": false,
+    "peak_lift_m": 2.574672614605658e-05,
+    "min_grasp_distance_m": 0.07071843326791069
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73127,
+    "reward": 0.19376623830423007,
+    "success": false,
+    "peak_lift_m": 0.00031826112687189864,
+    "min_grasp_distance_m": 0.02084590253327891
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73128,
+    "reward": 0.1691158365283989,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.03127016115915505
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73129,
+    "reward": 0.2157872055572224,
+    "success": false,
+    "peak_lift_m": 0.010581027285318075,
+    "min_grasp_distance_m": 0.026836203228799156
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73130,
+    "reward": 0.29393443736015956,
+    "success": false,
+    "peak_lift_m": 0.04175114771263666,
+    "min_grasp_distance_m": 0.04204513890939891
+  },
+  {
+    "phase": "evaluation",
+    "update": 0,
+    "seed": 73131,
+    "reward": 0.0752496132810135,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.09605201226953687
+  },
+  {
+    "phase": "train",
+    "update": 1,
+    "seed": 11001,
+    "reward": 0.0606240230997882,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.1133415746041884
+  },
+  {
+    "phase": "train",
+    "update": 1,
+    "seed": 11001,
+    "reward": 0.2141263269348446,
+    "success": false,
+    "peak_lift_m": 0.012486527285879515,
+    "min_grasp_distance_m": 0.030653960889323782
+  },
+  {
+    "phase": "train",
+    "update": 1,
+    "seed": 11001,
+    "reward": 0.06284533079614896,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.1104627421453156
+  },
+  {
+    "phase": "train",
+    "update": 1,
+    "seed": 11001,
+    "reward": 0.08980146374932159,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.0819087714066507
+  },
+  {
+    "phase": "optimizer",
+    "update": 1,
+    "delta": 0.000499026442412287,
+    "grad_norm": 0.0022270530462265015,
+    "group_std": 0.07273723185062408
+  },
+  {
+    "phase": "train",
+    "update": 2,
+    "seed": 11002,
+    "reward": 0.11793038477433236,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.06010931416245944
+  },
+  {
+    "phase": "train",
+    "update": 2,
+    "seed": 11002,
+    "reward": 0.07858833651312724,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.09257900958850092
+  },
+  {
+    "phase": "train",
+    "update": 2,
+    "seed": 11002,
+    "reward": 0.10944303423139233,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.06608453914438335
+  },
+  {
+    "phase": "train",
+    "update": 2,
+    "seed": 11002,
+    "reward": 0.40903707091206154,
+    "success": false,
+    "peak_lift_m": 0.06264305773479466,
+    "min_grasp_distance_m": 0.0220449482247884
+  },
+  {
+    "phase": "optimizer",
+    "update": 2,
+    "delta": 0.0004945021355524659,
+    "grad_norm": 0.0015895316610112786,
+    "group_std": 0.15445277094841003
+  },
+  {
+    "phase": "train",
+    "update": 3,
+    "seed": 11003,
+    "reward": 0.05421744220381875,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.12227665994467257
+  },
+  {
+    "phase": "train",
+    "update": 3,
+    "seed": 11003,
+    "reward": 0.45172863378757433,
+    "success": false,
+    "peak_lift_m": 0.08563988209420555,
+    "min_grasp_distance_m": 0.0398121969913534
+  },
+  {
+    "phase": "train",
+    "update": 3,
+    "seed": 11003,
+    "reward": 0.12325010988578418,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.05657961706972926
+  },
+  {
+    "phase": "train",
+    "update": 3,
+    "seed": 11003,
+    "reward": 0.2837135406105753,
+    "success": false,
+    "peak_lift_m": 0.02423743767330339,
+    "min_grasp_distance_m": 0.018299734061491105
+  },
+  {
+    "phase": "optimizer",
+    "update": 3,
+    "delta": 0.000492819701321423,
+    "grad_norm": 0.0013893492287024856,
+    "group_std": 0.1773238182067871
+  },
+  {
+    "phase": "train",
+    "update": 4,
+    "seed": 11004,
+    "reward": 0.12840386020001424,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.053302437055620426
+  },
+  {
+    "phase": "train",
+    "update": 4,
+    "seed": 11004,
+    "reward": 0.07699573879719686,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.09421686702688303
+  },
+  {
+    "phase": "train",
+    "update": 4,
+    "seed": 11004,
+    "reward": 0.1752105509781602,
+    "success": false,
+    "peak_lift_m": 0.0010554743587733242,
+    "min_grasp_distance_m": 0.030142566647788548
+  },
+  {
+    "phase": "train",
+    "update": 4,
+    "seed": 11004,
+    "reward": 0.17730379121145845,
+    "success": false,
+    "peak_lift_m": 0.005964653480750412,
+    "min_grasp_distance_m": 0.037509459860017365
+  },
+  {
+    "phase": "optimizer",
+    "update": 4,
+    "delta": 0.0004796988796442747,
+    "grad_norm": 0.003610373940318823,
+    "group_std": 0.04737888276576996
+  },
+  {
+    "phase": "train",
+    "update": 5,
+    "seed": 11005,
+    "reward": 0.10008013054007892,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.07323917978777104
+  },
+  {
+    "phase": "train",
+    "update": 5,
+    "seed": 11005,
+    "reward": 0.3068158989525189,
+    "success": false,
+    "peak_lift_m": 0.030130274604229606,
+    "min_grasp_distance_m": 0.017309350059793165
+  },
+  {
+    "phase": "train",
+    "update": 5,
+    "seed": 11005,
+    "reward": 0.1541364405095912,
+    "success": false,
+    "peak_lift_m": 0.0003813996537533233,
+    "min_grasp_distance_m": 0.03938567611045063
+  },
+  {
+    "phase": "train",
+    "update": 5,
+    "seed": 11005,
+    "reward": 0.1421841584830503,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.04514702478173374
+  },
+  {
+    "phase": "optimizer",
+    "update": 5,
+    "delta": 0.0004648821195587516,
+    "grad_norm": 0.0015810817712917924,
+    "group_std": 0.09036591649055481
+  },
+  {
+    "phase": "train",
+    "update": 6,
+    "seed": 11006,
+    "reward": 0.06722009933316125,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.105079089426731
+  },
+  {
+    "phase": "train",
+    "update": 6,
+    "seed": 11006,
+    "reward": 0.08480212241230105,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.08649122775445194
+  },
+  {
+    "phase": "train",
+    "update": 6,
+    "seed": 11006,
+    "reward": 0.043759834788858816,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.13941956281178852
+  },
+  {
+    "phase": "train",
+    "update": 6,
+    "seed": 11006,
+    "reward": 0.14430258392402448,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.04396388365050772
+  },
+  {
+    "phase": "optimizer",
+    "update": 6,
+    "delta": 0.0004526865668594837,
+    "grad_norm": 0.0019947178661823273,
+    "group_std": 0.04294845461845398
+  },
+  {
+    "phase": "train",
+    "update": 7,
+    "seed": 11007,
+    "reward": 0.06246963006099168,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.1109424318592745
+  },
+  {
+    "phase": "train",
+    "update": 7,
+    "seed": 11007,
+    "reward": 0.07849288209368863,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.0926762376920613
+  },
+  {
+    "phase": "train",
+    "update": 7,
+    "seed": 11007,
+    "reward": 0.08816208705986343,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.08338271193530487
+  },
+  {
+    "phase": "train",
+    "update": 7,
+    "seed": 11007,
+    "reward": 0.06865227468036642,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.1033925321393403
+  },
+  {
+    "phase": "optimizer",
+    "update": 7,
+    "delta": 0.00046339468099176884,
+    "grad_norm": 0.006006627343595028,
+    "group_std": 0.011276951991021633
+  },
+  {
+    "phase": "train",
+    "update": 8,
+    "seed": 11008,
+    "reward": 0.27184146974776235,
+    "success": false,
+    "peak_lift_m": 0.027944846822571066,
+    "min_grasp_distance_m": 0.028976586297429555
+  },
+  {
+    "phase": "train",
+    "update": 8,
+    "seed": 11008,
+    "reward": 0.11610777914926963,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.061355362202670516
+  },
+  {
+    "phase": "train",
+    "update": 8,
+    "seed": 11008,
+    "reward": 0.05299144706694482,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.12410643147424227
+  },
+  {
+    "phase": "train",
+    "update": 8,
+    "seed": 11008,
+    "reward": 0.29097506489033736,
+    "success": false,
+    "peak_lift_m": 0.0295041036144011,
+    "min_grasp_distance_m": 0.022924716648098992
+  },
+  {
+    "phase": "optimizer",
+    "update": 8,
+    "delta": 0.0004529047291725874,
+    "grad_norm": 0.0045517925173044205,
+    "group_std": 0.11680212616920471
+  },
+  {
+    "phase": "train",
+    "update": 9,
+    "seed": 11009,
+    "reward": 0.07777267848074311,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.09341365797558515
+  },
+  {
+    "phase": "train",
+    "update": 9,
+    "seed": 11009,
+    "reward": 0.04365882406446411,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.13960444008293255
+  },
+  {
+    "phase": "train",
+    "update": 9,
+    "seed": 11009,
+    "reward": 0.23251108471961518,
+    "success": false,
+    "peak_lift_m": 0.007775068605011596,
+    "min_grasp_distance_m": 0.015759732574538388
+  },
+  {
+    "phase": "train",
+    "update": 9,
+    "seed": 11009,
+    "reward": 0.07980579180745855,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.09134918695995045
+  },
+  {
+    "phase": "optimizer",
+    "update": 9,
+    "delta": 0.00044637289829552174,
+    "grad_norm": 0.004523956682533026,
+    "group_std": 0.08436159789562225
+  },
+  {
+    "phase": "train",
+    "update": 10,
+    "seed": 11010,
+    "reward": 0.20898474261293778,
+    "success": false,
+    "peak_lift_m": 0.007473558739804886,
+    "min_grasp_distance_m": 0.025033519793930915
+  },
+  {
+    "phase": "train",
+    "update": 10,
+    "seed": 11010,
+    "reward": 0.12480293240654299,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.055577997228453295
+  },
+  {
+    "phase": "train",
+    "update": 10,
+    "seed": 11010,
+    "reward": 0.11596557289881579,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.06145340449283259
+  },
+  {
+    "phase": "train",
+    "update": 10,
+    "seed": 11010,
+    "reward": 0.22668119675476228,
+    "success": false,
+    "peak_lift_m": 0.02445389249183676,
+    "min_grasp_distance_m": 0.0457635757264508
+  },
+  {
+    "phase": "optimizer",
+    "update": 10,
+    "delta": 0.00044027436524629593,
+    "grad_norm": 0.0033785414416342974,
+    "group_std": 0.056838616728782654
+  },
+  {
+    "phase": "train",
+    "update": 11,
+    "seed": 11011,
+    "reward": 0.08074631523673781,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.09041188708350602
+  },
+  {
+    "phase": "train",
+    "update": 11,
+    "seed": 11011,
+    "reward": 0.16995520011035992,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.03087408354435035
+  },
+  {
+    "phase": "train",
+    "update": 11,
+    "seed": 11011,
+    "reward": 0.09477835352672032,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.0775935898400136
+  },
+  {
+    "phase": "train",
+    "update": 11,
+    "seed": 11011,
+    "reward": 0.09228078083182505,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.07973000184340714
+  },
+  {
+    "phase": "optimizer",
+    "update": 11,
+    "delta": 0.00045114592649042606,
+    "grad_norm": 0.004243866074830294,
+    "group_std": 0.04080367088317871
+  },
+  {
+    "phase": "train",
+    "update": 12,
+    "seed": 11012,
+    "reward": 0.09324171064418321,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.07890126057486213
+  },
+  {
+    "phase": "train",
+    "update": 12,
+    "seed": 11012,
+    "reward": 0.056939621441649664,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.1183575587525848
+  },
+  {
+    "phase": "train",
+    "update": 12,
+    "seed": 11012,
+    "reward": 0.12851274909811497,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.05323462429416873
+  },
+  {
+    "phase": "train",
+    "update": 12,
+    "seed": 11012,
+    "reward": 0.08146471897226965,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.08970327099101953
+  },
+  {
+    "phase": "optimizer",
+    "update": 12,
+    "delta": 0.0004675784148275852,
+    "grad_norm": 0.0031138781923800707,
+    "group_std": 0.029774567112326622
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73100,
+    "reward": 0.042185428745269433,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.14235088374745553
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73101,
+    "reward": 0.09071666690327848,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.08109758552335171
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73102,
+    "reward": 0.18467321415724325,
+    "success": false,
+    "peak_lift_m": 0.004959383057735668,
+    "min_grasp_distance_m": 0.03212643380384726
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73103,
+    "reward": 0.2700735440624141,
+    "success": false,
+    "peak_lift_m": 0.031547721603382,
+    "min_grasp_distance_m": 0.03587489359232301
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73104,
+    "reward": 0.09161231154228966,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.08031161997842064
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73105,
+    "reward": 0.1279464255967468,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.05358794332676445
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73106,
+    "reward": 0.07474535463065522,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.09658990823454809
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73107,
+    "reward": 0.17191375371338233,
+    "success": false,
+    "peak_lift_m": 0.0033106377288022668,
+    "min_grasp_distance_m": 0.035539873740807366
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73108,
+    "reward": 0.09293832710462244,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.07916198352819864
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73109,
+    "reward": 0.11110538069248971,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.06487854330511152
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73110,
+    "reward": 0.2651046025923456,
+    "success": false,
+    "peak_lift_m": 0.025091025496757683,
+    "min_grasp_distance_m": 0.02749572758302554
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73111,
+    "reward": 0.11131565533619793,
+    "success": false,
+    "peak_lift_m": 0.005979541617843281,
+    "min_grasp_distance_m": 0.08138860745668935
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73112,
+    "reward": 0.10524115602100922,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.06921651817074254
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73113,
+    "reward": 0.1800923674867347,
+    "success": false,
+    "peak_lift_m": 0.0018567319140121198,
+    "min_grasp_distance_m": 0.029179423777523986
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73114,
+    "reward": 0.14332587346894313,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.044507203581014294
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73115,
+    "reward": 0.05809826957220421,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.11674600304470917
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73116,
+    "reward": 0.07565990081932496,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.09561700876252303
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73117,
+    "reward": 0.07644972432728032,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.09478620731323609
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73118,
+    "reward": 0.0469301137199894,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.1338241091900494
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73119,
+    "reward": 0.17501936272537888,
+    "success": false,
+    "peak_lift_m": 0.004983207124718666,
+    "min_grasp_distance_m": 0.036923157573978654
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73120,
+    "reward": 0.26297603861080443,
+    "success": false,
+    "peak_lift_m": 0.02373061743094722,
+    "min_grasp_distance_m": 0.026316387883596446
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73121,
+    "reward": 0.09297058177577891,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.07913422397935348
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73122,
+    "reward": 0.08620262609010244,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.08518082204594042
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73123,
+    "reward": 0.15128407701405244,
+    "success": false,
+    "peak_lift_m": 0.007558917918919359,
+    "min_grasp_distance_m": 0.055562017218484167
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73124,
+    "reward": 0.07158431960750068,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.10004678942198937
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73125,
+    "reward": 0.11837146913592402,
+    "success": false,
+    "peak_lift_m": 0.0021276690871529225,
+    "min_grasp_distance_m": 0.06500879842018645
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73126,
+    "reward": 0.10833685337470214,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.06689724256311491
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73127,
+    "reward": 0.11176553402402511,
+    "success": false,
+    "peak_lift_m": 0.0069264917539936,
+    "min_grasp_distance_m": 0.08396491518349047
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73128,
+    "reward": 0.14434125513891993,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.04394244756359735
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73129,
+    "reward": 0.19987741105234558,
+    "success": false,
+    "peak_lift_m": 0.005975896894686819,
+    "min_grasp_distance_m": 0.026743095961372254
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73130,
+    "reward": 0.12691312141723743,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.054236651905940764
+  },
+  {
+    "phase": "evaluation",
+    "update": 12,
+    "seed": 73131,
+    "reward": 0.07482509069903849,
+    "success": false,
+    "peak_lift_m": 0.0,
+    "min_grasp_distance_m": 0.09650461215802864
+  }
+]
